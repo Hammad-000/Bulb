@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bulbmain{
+   
+    margin-top: 230px;
+    width: 400px;
+    height: 400px;
+    background: #9999;
+    display: flex;
+    border: 2px solid white;
+    border-top-left-radius: 160px;
+    border-top-right-radius: 480px;
+    transform: rotate(45deg);
+    border-bottom-left-radius: 480px;
+    border-bottom-right-radius: 480px;
+    transition: all 0.3s ease;
+   background: radial-gradient(circle at center, #ffff66, #ffcc00, #9999);
+
+}
+.bulbmain {
+    transition: background 0.3s, box-shadow 0.3s;
+}
+
+.bulbmain:not(.on) {
+    background: #9999;
+    box-shadow: none;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+button:hover {
+    background-color: rgb(136, 132, 132);
+    transition: all 0.3s ease;
+}
+
+button{
+    cursor: pointer;
+    padding: 40px 4px;
+    display: flex;
+    border-radius: 5px;
+    border: 1px solid white;
+    background-color: rgb(151, 154, 154);
+}
+
+.holder{
+   
+    border-radius: 120px 40px 40px 120px;
+    margin-right: 38px;
+    margin: -0px 138px -212px -125px;
+    margin-top: -74px;
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    background-color: #6e6d83;
+    position: relative;
+    justify-content: space-between;
+    transform: rotate(45deg);
+    border: 2px solid black;
+    
+}
+.bulbmain.on {
+    background-color: yellow;
+    box-shadow: 0 0 60px 30px yellow;
+}
+body{
+    background-color: rgb(16, 16, 16);
+}
+.lines{
+    justify-content: center;
+    gap: 10px;
+    height: 96px;
+    width: 200px;
+    display: flex
+
+}
+
+p{
+   
+    border-radius: 10px;
+    border: 6px solid rgb(151, 154, 154);
+   
+}
