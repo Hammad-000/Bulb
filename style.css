@@ -118,3 +118,28 @@ button:hover {
 button:active {
     transform: translateY(1px);
 }
+
+.bulb-glass.on-yellow {
+    background: radial-gradient(circle at 50% 40%, #fff7d6 0%, #ffdf6d 40%, #ffb700 100%);
+    border-color: #ffe699;
+    box-shadow: 0 0 80px 30px rgba(255, 215, 0, 0.45), 
+                inset 0 0 20px rgba(255, 255, 255, 0.6);
+}
+
+.bulb-glass.on-yellow .filament {
+    border-color: #ff5100;
+    box-shadow: 0 0 10px #ff6600;
+}
+
+/* --- STATE 2: WHITE LIGHT (Second Click) --- */
+.bulb-glass.on-white {
+    background: radial-gradient(circle at 50% 40%, #ffffff 0%, #e6f2ff 50%, #adcfff 100%);
+    border-color: #e6f0ff;
+    box-shadow: 0 0 80px 30px rgba(173, 207, 255, 0.6), 
+                inset 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+.bulb-glass.on-white .filament {
+    border-color: #aae0ff;
+    box-shadow: 0 0 12px #7cd0ff;
+}
