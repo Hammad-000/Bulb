@@ -7,8 +7,21 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    
 
     <div class="room-container">
+            <div class="dashboard">
+            <h3>Bulb Control Panel</h3>
+            <div class="control-row">
+                <span class="label">Light State:</span>
+                <div class="btn-group">
+                    <button class="btn active" id="btn-off" onclick="setLight('off')">Off</button>
+                    <button class="btn" id="btn-warm" onclick="setLight('warm')">Warm 🟡</button>
+                    <button class="btn" id="btn-white" onclick="setLight('white')">White ⚪</button>
+                    <button class="btn" id="btn-party" onclick="setLight('party')">Party 🎉</button>
+                </div>
+            </div>
+        </div>
         <div class="bulb-container">
             <div class="wire"></div>
             <div class="bulb-glass off" id="bulb">
@@ -21,18 +34,7 @@
             </div>
         </div>
 
-        <div class="dashboard">
-            <h3>Bulb Control Panel</h3>
-            <div class="control-row">
-                <span class="label">Light State:</span>
-                <div class="btn-group">
-                    <button class="btn active" id="btn-off" onclick="setLight('off')">Off</button>
-                    <button class="btn" id="btn-warm" onclick="setLight('warm')">Warm 🟡</button>
-                    <button class="btn" id="btn-white" onclick="setLight('white')">White ⚪</button>
-                    <button class="btn" id="btn-party" onclick="setLight('party')">Party 🎉</button>
-                </div>
-            </div>
-        </div>
+    
     </div>
 
     <script src="app.js"></script>
