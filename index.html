@@ -3,25 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Modern Interactive Bulb 💡</title>
+    <title>The Ultimate Bulb Sandbox 💡</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="bulb-container">
-        <div class="bulb-glass" id="bulb">
-            <div class="filament"></div>
+    <div class="room-container">
+        <div class="bulb-container">
+            <div class="wire"></div>
+            <div class="bulb-glass off" id="bulb">
+                <div class="filament"></div>
+            </div>
+            <div class="bulb-base">
+                <div class="screw-thread"></div>
+                <div class="screw-thread"></div>
+                <div class="base-bottom"></div>
+            </div>
         </div>
-        
-        <div class="bulb-base">
-            <div class="screw-thread"></div>
-            <div class="screw-thread"></div>
-            <div class="screw-thread"></div>
-            <div class="base-bottom"></div>
+
+        <div class="dashboard">
+            <h3>Bulb Control Panel</h3>
+            <div class="control-row">
+                <span class="label">Light State:</span>
+                <div class="btn-group">
+                    <button class="btn active" id="btn-off" onclick="setLight('off')">Off</button>
+                    <button class="btn" id="btn-warm" onclick="setLight('warm')">Warm 🟡</button>
+                    <button class="btn" id="btn-white" onclick="setLight('white')">White ⚪</button>
+                    <button class="btn" id="btn-party" onclick="setLight('party')">Party 🎉</button>
+                </div>
+            </div>
         </div>
     </div>
-
-    <button id="switchBtn" onclick="toggleBulb()">Turn ON</button>
 
     <script src="app.js"></script>
 </body>
